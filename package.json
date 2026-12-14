@@ -1,0 +1,10 @@
+{
+  "name": "omp-grill-me",
+  "version": "1.0.0",
+  "description": "Grill Me for Oh My Pi: design interviews with native forms, swipe cards and Plan Mode review.",
+  "license": "MIT",
+  "repository": "github:github19155/omp-grill-me",
+  "keywords": ["oh-my-pi", "omp", "grill-me", "agent-skills"],
+  "files": ["skills"],
+  "omp": {}
+}
